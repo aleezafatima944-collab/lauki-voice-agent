@@ -6,7 +6,7 @@ https://lnkd.in/p/d4zWRvJg
 
 ## Voice Agent
 
-A real-time voice-based customer support agent for **Lauki Phones** — a fictional Indian telecom company. Customers speak to an AI assistant over a live audio stream that can look up account balances, answer plan questions using RAG over PDF docs, check network coverage, recommend plans, and escalate to human support. Built with **LiveKit Agents**, **LangChain + Groq**, **Docling**, and **Qdrant**.
+Lauki Voice Agent is a voice-based AI customer-support assistant for a fictional telecom company. Instead of typing, customers speak their questions and hear answers back. Behind the voice layer, a LangChain agent uses retrieval-augmented generation over company PDFs and a set of tools (plans, account balance, network coverage, plan comparison, upgrade advice and human escalation). A price guardrail and an automated benchmark check that the agent never invents prices. All customer and plan data is simulated.
 
 ---
 
